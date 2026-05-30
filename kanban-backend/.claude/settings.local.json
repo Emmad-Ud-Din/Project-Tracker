@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\emmad\\\\kanban-backend\" -Recurse -File)",
+      "Bash(Select-Object FullName)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\emmad\\\\kanban-frontend\" -Recurse -File)",
+      "Bash(Sort-Object FullName)",
+      "Bash(grep -E \"\\\\.\\(json|js|jsx|tsx|ts|yml|yaml\\)$\")",
+      "PowerShell(netstat -ano)"
+    ]
+  }
+}
